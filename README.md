@@ -56,3 +56,5 @@ Patched file SHA-256 `c146c936c5a2312f50e499cf5c28f888a2e84b77b5cc48514e50e93a69
 ![Damage Recovery](screenshots/damage-recovery.png)
 
 ![Walking shadow](screenshots/walking-shadow.png)
+
+See the [legal notice](LEGAL.md).
