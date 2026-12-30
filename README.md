@@ -33,7 +33,7 @@ The **Select** inventory uses navy panels, soft white lettering, and a lighter b
 
 ## Landing shadow
 
-Glendaal's original walking shadow keeps its size and shape and is now solid black. In the air, a black landing shadow marks the highest floor or platform below him and drops to the floor as he clears a platform edge. Traps can still hurt Glendaal. The marker uses a spare sprite slot. Rooms with no free slot skip the marker.
+Glendaal's original walking shadow keeps its size and shape and is now solid black. In the air, a 20-pixel-wide black landing shadow marks the highest floor or platform below him and drops to the floor as he clears a platform edge. Traps can still hurt Glendaal. The marker uses two on-screen sprite entries and a spare tile pair. It is skipped if those entries or tiles are unavailable.
 
 ## Apply
 
@@ -46,7 +46,7 @@ Mesen 2.2.1 headless checks used prepared saves to open the map and resume play 
 
 Base file SHA-256 `cfd666f0bbabec59613d9fe189db7d0a060a78047bc084c0c365840769047bf2`
 
-Patched file SHA-256 `ffe0ee32fda42982f7374cbf18339ca665a14b7e16609f9591ee924c8d5ee2ea`
+Patched file SHA-256 `c146c936c5a2312f50e499cf5c28f888a2e84b77b5cc48514e50e93a697d0f19`
 
 ## Screenshots
 
