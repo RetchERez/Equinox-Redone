@@ -33,7 +33,7 @@ The **Select** inventory uses navy panels, soft white lettering, and a lighter b
 
 ## Landing shadow
 
-When Glendaal is airborne in a dungeon, a black landing shadow marks the surface directly below his current position. It drops to the floor as he clears a platform edge. Traps can still hurt Glendaal. The marker uses a spare sprite slot. Rooms with no free slot skip the marker.
+A solid black oval stays under Glendaal as he walks and marks the highest floor or platform directly beneath him during a jump. It drops to the floor as he clears a platform edge. Traps can still hurt Glendaal. The marker uses a spare sprite slot. Rooms with no free slot skip the marker.
 
 ## Apply
 
@@ -46,7 +46,7 @@ Mesen 2.2.1 headless checks used prepared saves to open the map and resume play 
 
 Base file SHA-256 `cfd666f0bbabec59613d9fe189db7d0a060a78047bc084c0c365840769047bf2`
 
-Patched file SHA-256 `f84b2c17b6d3d8b95a7d7069883c74765ef07609e463b1001d8575319bad4e26`
+Patched file SHA-256 `963a5c042cef534bd17e55ed7f24d679c97c26240945fc003c3f2c79634b46ed`
 
 ## Screenshots
 
@@ -54,3 +54,5 @@ Patched file SHA-256 `f84b2c17b6d3d8b95a7d7069883c74765ef07609e463b1001d8575319b
 ![Inventory](screenshots/inventory.png)
 ![Landing Shadow](screenshots/landing-shadow.png)
 ![Damage Recovery](screenshots/damage-recovery.png)
+
+![Walking shadow](screenshots/walking-shadow.png)
